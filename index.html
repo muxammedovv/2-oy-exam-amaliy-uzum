@@ -1,0 +1,770 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Uzum Market</title>
+    <link rel="stylesheet" href="./css/style.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+      integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+  </head>
+  <body>
+    <header class="header">
+      <div class="container">
+        <div class="site-header">
+          <div class="header-logo-wrap">
+            <div class="header-logo">
+              <img
+                width="247px"
+                height="37px"
+                class="uzum-logo"
+                src="https://vectorseek.com/wp-content/uploads/2024/04/Uzum-Market-Logo-Vector.svg-.png"
+                alt=""
+              />
+            </div>
+            <button class="menu-btn" onclick="toggleMenu()">
+              <i class="fa-solid fa-bars"></i>
+            </button>
+          </div>
+          <div class="header-cataloge">
+            <button class="cataloge-btn">
+              <i
+                class="fa-solid fa-layer-group"
+                style="color: rgb(177, 151, 252)"
+              ></i>
+              <p>Katalog</p>
+            </button>
+          </div>
+          <div class="header-inp">
+            <input
+              class="inp-header"
+              type="text"
+              onkeydown="if (event.key === 'Enter') searchCards();"
+              onclick="filterCards()"
+              placeholder="Mahsulotlar va turkumlar izlash"
+            />
+            <button class="inp-btn">
+              <i
+                onclick="filterCards()"
+                class="fa-solid fa-magnifying-glass"
+                style="color: rgb(45, 43, 43)"
+              ></i>
+            </button>
+          </div>
+          <div class="mobile-nav">
+            <div class="info-box">
+              <div class="info">
+                <button>
+                  <i
+                    class="fa-regular fa-user fa-xl"
+                    style="color: rgb(45, 43, 43)"
+                  ></i>
+                </button>
+                <h3>Kirish</h3>
+              </div>
+              <div class="info">
+                <button>
+                  <i
+                    class="fa-regular fa-heart fa-xl"
+                    style="color: rgb(45, 43, 43)"
+                  ></i>
+                </button>
+                <h3>Saralangan</h3>
+              </div>
+              <div class="info">
+                <button>
+                  <i
+                    class="fa-solid fa-inbox fa-xl"
+                    style="color: rgb(24, 23, 23)"
+                  ></i>
+                </button>
+                <h3>Savatga</h3>
+              </div>
+              <div class="info">
+                <button>
+                  <i
+                    class="fa-regular fa-address-card fa-xl"
+                    style="color: rgb(24, 23, 23)"
+                  ></i>
+                </button>
+                <h3>Kabinet</h3>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </header>
+    <main class="main">
+      <div class="container">
+        <swiper-container class="mySwiper" navigation="true">
+          <swiper-slide
+            ><img class="swipe-img1" src="./img/div.banner-wrapper.png" alt=""
+          /></swiper-slide>
+          <swiper-slide
+            ><img
+              class="swipe-img2"
+              src="./img/div.inline-banner (1).png"
+              alt=""
+          /></swiper-slide>
+          <swiper-slide
+            ><img class="swipe-img3" src="./img/div.inline-banner.png" alt=""
+          /></swiper-slide>
+        </swiper-container>
+      </div>
+      <div class="container">
+        <div class="smartphones"><h2>Smartfonlar</h2></div>
+      </div>
+      <div class="card-wrapper">
+        <div class="container">
+          <div class="card-box">
+            <div class="card phone">
+              <div class="card-img">
+                <img src="./img/phone-1.png" alt="" />
+              </div>
+              <div class="card-info">
+                <h3 class="card-price">2 449 000 so'm</h3>
+                <mark class="card-credit">105 117 so'm/oyiga</mark>
+                <h3 class="card-name">
+                  Smartfon Xiaomi Redmi Note 13, 6/128 GB, 8/128 GB, 8/256GB,…
+                </h3>
+                <button class="card-btn">Savatga</button>
+              </div>
+            </div>
+            <div class="card phone">
+              <div class="card-img">
+                <img src="./img/phone-2.png" alt="" />
+              </div>
+              <div class="card-info">
+                <h3 class="card-price">2 449 000 so'm</h3>
+                <mark class="card-credit">105 117 so'm/oyiga</mark>
+                <h3 class="card-name">
+                  Smartfon Xiaomi Redmi Note 13, 6/128 GB, 8/128 GB, 8/256GB,…
+                </h3>
+                <button class="card-btn">Savatga</button>
+              </div>
+            </div>
+            <div class="card phone">
+              <div class="card-img">
+                <img src="./img/phone-3.png" alt="" />
+              </div>
+              <div class="card-info">
+                <h3 class="card-price">2 449 000 so'm</h3>
+                <mark class="card-credit">105 117 so'm/oyiga</mark>
+                <h3 class="card-name">
+                  Smartfon Xiaomi Redmi Note 13, 6/128 GB, 8/128 GB, 8/256GB,…
+                </h3>
+                <button class="card-btn">Savatga</button>
+              </div>
+            </div>
+            <div class="card phone">
+              <div class="card-img">
+                <img
+                  class="card-img"
+                  src="https://images.uzum.uz/d6khh821146th72spqg0/original.jpg"
+                  alt=""
+                />
+              </div>
+              <div class="card-info">
+                <h3 class="card-price">2 449 000 so'm</h3>
+                <mark class="card-credit">105 117 so'm/oyiga</mark>
+                <h3 class="card-name">
+                  Smartfon Xiaomi Redmi Note 13, 6/128 GB, 8/128 GB, 8/256GB,…
+                </h3>
+                <button class="card-btn">Savatga</button>
+              </div>
+            </div>
+            <div class="card phone">
+              <div class="card-img">
+                <img
+                  class="card-img"
+                  src="https://images.uzum.uz/d3gfhhjq345ij963mf00/t_product_540_high.jpg"
+                  alt=""
+                />
+              </div>
+              <div class="card-info">
+                <h3 class="card-price">2 449 000 so'm</h3>
+                <mark class="card-credit">105 117 so'm/oyiga</mark>
+                <h3 class="card-name">
+                  Smartfon Xiaomi Redmi Note 13, 6/128 GB, 8/128 GB, 8/256GB,…
+                </h3>
+                <button class="card-btn">Savatga</button>
+              </div>
+            </div>
+            <div class="card phone">
+              <div class="card-img">
+                <img src="./img/phone-1.png" alt="" />
+              </div>
+              <div class="card-info">
+                <h3 class="card-price">2 449 000 so'm</h3>
+                <mark class="card-credit">105 117 so'm/oyiga</mark>
+                <h3 class="card-name">
+                  Smartfon Xiaomi Redmi Note 13, 6/128 GB, 8/128 GB, 8/256GB,…
+                </h3>
+                <button class="card-btn">Savatga</button>
+              </div>
+            </div>
+            <div class="card phone">
+              <div class="card-img">
+                <img src="./img/phone-2.png" alt="" />
+              </div>
+              <div class="card-info">
+                <h3 class="card-price">2 449 000 so'm</h3>
+                <mark class="card-credit">105 117 so'm/oyiga</mark>
+                <h3 class="card-name">
+                  Smartfon Xiaomi Redmi Note 13, 6/128 GB, 8/128 GB, 8/256GB,…
+                </h3>
+                <button class="card-btn">Savatga</button>
+              </div>
+            </div>
+            <div class="card phone">
+              <div class="card-img">
+                <img src="./img/phone-3.png" alt="" />
+              </div>
+              <div class="card-info">
+                <h3 class="card-price">2 449 000 so'm</h3>
+                <mark class="card-credit">105 117 so'm/oyiga</mark>
+                <h3 class="card-name">
+                  Smartfon Xiaomi Redmi Note 13, 6/128 GB, 8/128 GB, 8/256GB,…
+                </h3>
+                <button class="card-btn">Savatga</button>
+              </div>
+            </div>
+            <div class="card phone">
+              <div class="card-img">
+                <img
+                  class="card-img"
+                  src="https://images.uzum.uz/d6khh821146th72spqg0/original.jpg"
+                  alt=""
+                />
+              </div>
+              <div class="card-info">
+                <h3 class="card-price">2 449 000 so'm</h3>
+                <mark class="card-credit">105 117 so'm/oyiga</mark>
+                <h3 class="card-name">
+                  Smartfon Xiaomi Redmi Note 13, 6/128 GB, 8/128 GB, 8/256GB,…
+                </h3>
+                <button class="card-btn">Savatga</button>
+              </div>
+            </div>
+            <div class="card phone">
+              <div class="card-img">
+                <img
+                  class="card-img"
+                  src="https://images.uzum.uz/d3gfhhjq345ij963mf00/t_product_540_high.jpg"
+                  alt=""
+                />
+              </div>
+              <div class="card-info">
+                <h3 class="card-price">2 449 000 so'm</h3>
+                <mark class="card-credit">105 117 so'm/oyiga</mark>
+                <h3 class="card-name">
+                  Smartfon Xiaomi Redmi Note 13, 6/128 GB, 8/128 GB, 8/256GB,…
+                </h3>
+                <button class="card-btn">Savatga</button>
+              </div>
+            </div>
+            <div class="card computer">
+              <div class="card-img">
+                <img
+                  src="https://images.uzum.uz/d64nfmk3obpn7570n8lg/original.jpg"
+                  alt=""
+                />
+              </div>
+              <div class="card-info">
+                <h3 class="card-price">2 996 000 so'm</h3>
+                <mark class="card-credit">105 117 so'm/oyiga</mark>
+                <h3 class="card-name">
+                  Smartfon Xiaomi Redmi Note 13, 6/128 GB, 8/128 GB, 8/256GB,…
+                </h3>
+                <button class="card-btn">Savatga</button>
+              </div>
+            </div>
+            <div class="card computer">
+              <div class="card-img">
+                <img
+                  src="https://images.uzum.uz/d5j150rs2tab83sbljq0/original.jpg"
+                  alt=""
+                />
+              </div>
+              <div class="card-info">
+                <h3 class="card-price">2 618</h3>
+                <mark class="card-credit">105 117 so'm/oyiga</mark>
+                <h3 class="card-name">
+                  Smartfon Xiaomi Redmi Note 13, 6/128 GB, 8/128 GB, 8/256GB,…
+                </h3>
+                <button class="card-btn">Savatga</button>
+              </div>
+            </div>
+            <div class="card computer">
+              <div class="card-img">
+                <img
+                  src="https://images.uzum.uz/cuhpeaei4n324lr8el8g/original.jpg"
+                  alt=""
+                />
+              </div>
+              <div class="card-info">
+                <h3 class="card-price">2 449 000 so'm</h3>
+                <mark class="card-credit">105 117 so'm/oyiga</mark>
+                <h3 class="card-name">
+                  Smartfon Xiaomi Redmi Note 13, 6/128 GB, 8/128 GB, 8/256GB,…
+                </h3>
+                <button class="card-btn">Savatga</button>
+              </div>
+            </div>
+            <div class="card computer">
+              <div class="card-img">
+                <img
+                  class="card-img"
+                  src="https://images.uzum.uz/cvbev0ei4n36ls3v6hj0/original.jpg"
+                  alt=""
+                />
+              </div>
+              <div class="card-info">
+                <h3 class="card-price">2 449 000 so'm</h3>
+                <mark class="card-credit">105 117 so'm/oyiga</mark>
+                <h3 class="card-name">
+                  Smartfon Xiaomi Redmi Note 13, 6/128 GB, 8/128 GB, 8/256GB,…
+                </h3>
+                <button class="card-btn">Savatga</button>
+              </div>
+            </div>
+            <div class="card computer">
+              <div class="card-img">
+                <img
+                  class="card-img"
+                  src="https://images.uzum.uz/d629u5571them7icihl0/original.jpg"
+                  alt=""
+                />
+              </div>
+              <div class="card-info">
+                <h3 class="card-price">2 449 000 so'm</h3>
+                <mark class="card-credit">105 117 so'm/oyiga</mark>
+                <h3 class="card-name">
+                  Smartfon Xiaomi Redmi Note 13, 6/128 GB, 8/128 GB, 8/256GB,…
+                </h3>
+                <button class="card-btn">Savatga</button>
+              </div>
+            </div>
+            <div class="card computer">
+              <div class="card-img">
+                <img
+                  src="https://images.uzum.uz/d64nfmk3obpn7570n8lg/original.jpg"
+                  alt=""
+                />
+              </div>
+              <div class="card-info">
+                <h3 class="card-price">2 996 000 so'm</h3>
+                <mark class="card-credit">105 117 so'm/oyiga</mark>
+                <h3 class="card-name">
+                  Smartfon Xiaomi Redmi Note 13, 6/128 GB, 8/128 GB, 8/256GB,…
+                </h3>
+                <button class="card-btn">Savatga</button>
+              </div>
+            </div>
+            <div class="card computer">
+              <div class="card-img">
+                <img
+                  src="https://images.uzum.uz/d5j150rs2tab83sbljq0/original.jpg"
+                  alt=""
+                />
+              </div>
+              <div class="card-info">
+                <h3 class="card-price">2 618</h3>
+                <mark class="card-credit">105 117 so'm/oyiga</mark>
+                <h3 class="card-name">
+                  Smartfon Xiaomi Redmi Note 13, 6/128 GB, 8/128 GB, 8/256GB,…
+                </h3>
+                <button class="card-btn">Savatga</button>
+              </div>
+            </div>
+            <div class="card computer">
+              <div class="card-img">
+                <img
+                  src="https://images.uzum.uz/cuhpeaei4n324lr8el8g/original.jpg"
+                  alt=""
+                />
+              </div>
+              <div class="card-info">
+                <h3 class="card-price">2 449 000 so'm</h3>
+                <mark class="card-credit">105 117 so'm/oyiga</mark>
+                <h3 class="card-name">
+                  Smartfon Xiaomi Redmi Note 13, 6/128 GB, 8/128 GB, 8/256GB,…
+                </h3>
+                <button class="card-btn">Savatga</button>
+              </div>
+            </div>
+            <div class="card computer">
+              <div class="card-img">
+                <img
+                  class="card-img"
+                  src="https://images.uzum.uz/cvbev0ei4n36ls3v6hj0/original.jpg"
+                  alt=""
+                />
+              </div>
+              <div class="card-info">
+                <h3 class="card-price">2 449 000 so'm</h3>
+                <mark class="card-credit">105 117 so'm/oyiga</mark>
+                <h3 class="card-name">
+                  Smartfon Xiaomi Redmi Note 13, 6/128 GB, 8/128 GB, 8/256GB,…
+                </h3>
+                <button class="card-btn">Savatga</button>
+              </div>
+            </div>
+            <div class="card computer">
+              <div class="card-img">
+                <img
+                  class="card-img"
+                  src="https://images.uzum.uz/d629u5571them7icihl0/original.jpg"
+                  alt=""
+                />
+              </div>
+              <div class="card-info">
+                <h3 class="card-price">2 449 000 so'm</h3>
+                <mark class="card-credit">105 117 so'm/oyiga</mark>
+                <h3 class="card-name">
+                  Smartfon Xiaomi Redmi Note 13, 6/128 GB, 8/128 GB, 8/256GB,…
+                </h3>
+                <button class="card-btn">Savatga</button>
+              </div>
+            </div>
+            <div class="card sport">
+              <div class="card-img">
+                <img
+                  src="https://images.uzum.uz/d491vu5sp2tr82i3n310/original.jpg"
+                  alt=""
+                />
+              </div>
+              <div class="card-info">
+                <h3 class="card-price">2 996 000 so'm</h3>
+                <mark class="card-credit">105 117 so'm/oyiga</mark>
+                <h3 class="card-name">
+                  Smartfon Xiaomi Redmi Note 13, 6/128 GB, 8/128 GB, 8/256GB,…
+                </h3>
+                <button class="card-btn">Savatga</button>
+              </div>
+            </div>
+            <div class="card sport">
+              <div class="card-img">
+                <img
+                  src="https://images.uzum.uz/d30q07niub35i07kh0tg/original.jpg"
+                  alt=""
+                />
+              </div>
+              <div class="card-info">
+                <h3 class="card-price">2 618</h3>
+                <mark class="card-credit">105 117 so'm/oyiga</mark>
+                <h3 class="card-name">
+                  Smartfon Xiaomi Redmi Note 13, 6/128 GB, 8/128 GB, 8/256GB,…
+                </h3>
+                <button class="card-btn">Savatga</button>
+              </div>
+            </div>
+            <div class="card sport">
+              <div class="card-img">
+                <img
+                  src="https://images.uzum.uz/d6ndsra1146th72tus6g/original.jpg"
+                  alt=""
+                />
+              </div>
+              <div class="card-info">
+                <h3 class="card-price">2 449 000 so'm</h3>
+                <mark class="card-credit">105 117 so'm/oyiga</mark>
+                <h3 class="card-name">
+                  Smartfon Xiaomi Redmi Note 13, 6/128 GB, 8/128 GB, 8/256GB,…
+                </h3>
+                <button class="card-btn">Savatga</button>
+              </div>
+            </div>
+            <div class="card sport">
+              <div class="card-img">
+                <img
+                  class="card-img"
+                  src="https://images.uzum.uz/d7n4ekk9g1ktqmlhqhmg/original.jpg"
+                  alt=""
+                />
+              </div>
+              <div class="card-info">
+                <h3 class="card-price">2 449 000 so'm</h3>
+                <mark class="card-credit">105 117 so'm/oyiga</mark>
+                <h3 class="card-name">
+                  Smartfon Xiaomi Redmi Note 13, 6/128 GB, 8/128 GB, 8/256GB,…
+                </h3>
+                <button class="card-btn">Savatga</button>
+              </div>
+            </div>
+            <div class="card sport">
+              <div class="card-img">
+                <img
+                  class="card-img"
+                  src="https://images.uzum.uz/d394rir4eu2s0bgjc4p0/original.jpg"
+                  alt=""
+                />
+              </div>
+              <div class="card-info">
+                <h3 class="card-price">2 449 000 so'm</h3>
+                <mark class="card-credit">105 117 so'm/oyiga</mark>
+                <h3 class="card-name">
+                  Smartfon Xiaomi Redmi Note 13, 6/128 GB, 8/128 GB, 8/256GB,…
+                </h3>
+                <button class="card-btn">Savatga</button>
+              </div>
+            </div>
+            <div class="card sport">
+              <div class="card-img">
+                <img
+                  src="https://images.uzum.uz/d491vu5sp2tr82i3n310/original.jpg"
+                  alt=""
+                />
+              </div>
+              <div class="card-info">
+                <h3 class="card-price">2 996 000 so'm</h3>
+                <mark class="card-credit">105 117 so'm/oyiga</mark>
+                <h3 class="card-name">
+                  Smartfon Xiaomi Redmi Note 13, 6/128 GB, 8/128 GB, 8/256GB,…
+                </h3>
+                <button class="card-btn">Savatga</button>
+              </div>
+            </div>
+            <div class="card sport">
+              <div class="card-img">
+                <img
+                  src="https://images.uzum.uz/d30q07niub35i07kh0tg/original.jpg"
+                  alt=""
+                />
+              </div>
+              <div class="card-info">
+                <h3 class="card-price">2 618</h3>
+                <mark class="card-credit">105 117 so'm/oyiga</mark>
+                <h3 class="card-name">
+                  Smartfon Xiaomi Redmi Note 13, 6/128 GB, 8/128 GB, 8/256GB,…
+                </h3>
+                <button class="card-btn">Savatga</button>
+              </div>
+            </div>
+            <div class="card sport">
+              <div class="card-img">
+                <img
+                  src="https://images.uzum.uz/d6ndsra1146th72tus6g/original.jpg"
+                  alt=""
+                />
+              </div>
+              <div class="card-info">
+                <h3 class="card-price">2 449 000 so'm</h3>
+                <mark class="card-credit">105 117 so'm/oyiga</mark>
+                <h3 class="card-name">
+                  Smartfon Xiaomi Redmi Note 13, 6/128 GB, 8/128 GB, 8/256GB,…
+                </h3>
+                <button class="card-btn">Savatga</button>
+              </div>
+            </div>
+            <div class="card sport">
+              <div class="card-img">
+                <img
+                  class="card-img"
+                  src="https://images.uzum.uz/d7n4ekk9g1ktqmlhqhmg/original.jpg"
+                  alt=""
+                />
+              </div>
+              <div class="card-info">
+                <h3 class="card-price">2 449 000 so'm</h3>
+                <mark class="card-credit">105 117 so'm/oyiga</mark>
+                <h3 class="card-name">
+                  Smartfon Xiaomi Redmi Note 13, 6/128 GB, 8/128 GB, 8/256GB,…
+                </h3>
+                <button class="card-btn">Savatga</button>
+              </div>
+            </div>
+            <div class="card sport">
+              <div class="card-img">
+                <img
+                  class="card-img"
+                  src="https://images.uzum.uz/d394rir4eu2s0bgjc4p0/original.jpg"
+                  alt=""
+                />
+              </div>
+              <div class="card-info">
+                <h3 class="card-price">2 449 000 so'm</h3>
+                <mark class="card-credit">105 117 so'm/oyiga</mark>
+                <h3 class="card-name">
+                  Smartfon Xiaomi Redmi Note 13, 6/128 GB, 8/128 GB, 8/256GB,…
+                </h3>
+                <button class="card-btn">Savatga</button>
+              </div>
+            </div>
+            <div class="card mebel">
+              <div class="card-img">
+                <img
+                  src="https://images.uzum.uz/d6g19hq1146jevjr2jpg/original.jpg"
+                  alt=""
+                />
+              </div>
+              <div class="card-info">
+                <h3 class="card-price">2 996 000 so'm</h3>
+                <mark class="card-credit">105 117 so'm/oyiga</mark>
+                <h3 class="card-name">
+                  Smartfon Xiaomi Redmi Note 13, 6/128 GB, 8/128 GB, 8/256GB,…
+                </h3>
+                <button class="card-btn">Savatga</button>
+              </div>
+            </div>
+            <div class="card mebel">
+              <div class="card-img">
+                <img
+                  src="https://images.uzum.uz/d79ngsc3obpufnh9opb0/original.jpg"
+                  alt=""
+                />
+              </div>
+              <div class="card-info">
+                <h3 class="card-price">2 618</h3>
+                <mark class="card-credit">105 117 so'm/oyiga</mark>
+                <h3 class="card-name">
+                  Smartfon Xiaomi Redmi Note 13, 6/128 GB, 8/128 GB, 8/256GB,…
+                </h3>
+                <button class="card-btn">Savatga</button>
+              </div>
+            </div>
+            <div class="card mebel">
+              <div class="card-img">
+                <img
+                  src="https://images.uzum.uz/d77qddrsv8vlb6mlihb0/original.jpg"
+                  alt=""
+                />
+              </div>
+              <div class="card-info">
+                <h3 class="card-price">2 449 000 so'm</h3>
+                <mark class="card-credit">105 117 so'm/oyiga</mark>
+                <h3 class="card-name">
+                  Smartfon Xiaomi Redmi Note 13, 6/128 GB, 8/128 GB, 8/256GB,…
+                </h3>
+                <button class="card-btn">Savatga</button>
+              </div>
+            </div>
+            <div class="card mebel">
+              <div class="card-img">
+                <img
+                  class="card-img"
+                  src="https://images.uzum.uz/d2h5f8d2lln9489nstv0/original.jpg"
+                  alt=""
+                />
+              </div>
+              <div class="card-info">
+                <h3 class="card-price">2 449 000 so'm</h3>
+                <mark class="card-credit">105 117 so'm/oyiga</mark>
+                <h3 class="card-name">
+                  Smartfon Xiaomi Redmi Note 13, 6/128 GB, 8/128 GB, 8/256GB,…
+                </h3>
+                <button class="card-btn">Savatga</button>
+              </div>
+            </div>
+            <div class="card mebel">
+              <div class="card-img">
+                <img
+                  class="card-img"
+                  src="https://images.uzum.uz/d3d1q0t2lln30qq44j10/original.jpg"
+                  alt=""
+                />
+              </div>
+              <div class="card-info">
+                <h3 class="card-price">2 449 000 so'm</h3>
+                <mark class="card-credit">105 117 so'm/oyiga</mark>
+                <h3 class="card-name">
+                  Smartfon Xiaomi Redmi Note 13, 6/128 GB, 8/128 GB, 8/256GB,…
+                </h3>
+                <button class="card-btn">Savatga</button>
+              </div>
+            </div>
+            <div class="card mebel">
+              <div class="card-img">
+                <img
+                  src="https://images.uzum.uz/d6g19hq1146jevjr2jpg/original.jpg"
+                  alt=""
+                />
+              </div>
+              <div class="card-info">
+                <h3 class="card-price">2 996 000 so'm</h3>
+                <mark class="card-credit">105 117 so'm/oyiga</mark>
+                <h3 class="card-name">
+                  Smartfon Xiaomi Redmi Note 13, 6/128 GB, 8/128 GB, 8/256GB,…
+                </h3>
+                <button class="card-btn">Savatga</button>
+              </div>
+            </div>
+            <div class="card mebel">
+              <div class="card-img">
+                <img
+                  src="https://images.uzum.uz/d79ngsc3obpufnh9opb0/original.jpg"
+                  alt=""
+                />
+              </div>
+              <div class="card-info">
+                <h3 class="card-price">2 618</h3>
+                <mark class="card-credit">105 117 so'm/oyiga</mark>
+                <h3 class="card-name">
+                  Smartfon Xiaomi Redmi Note 13, 6/128 GB, 8/128 GB, 8/256GB,…
+                </h3>
+                <button class="card-btn">Savatga</button>
+              </div>
+            </div>
+            <div class="card mebel">
+              <div class="card-img">
+                <img
+                  src="https://images.uzum.uz/d77qddrsv8vlb6mlihb0/original.jpg"
+                  alt=""
+                />
+              </div>
+              <div class="card-info">
+                <h3 class="card-price">2 449 000 so'm</h3>
+                <mark class="card-credit">105 117 so'm/oyiga</mark>
+                <h3 class="card-name">
+                  Smartfon Xiaomi Redmi Note 13, 6/128 GB, 8/128 GB, 8/256GB,…
+                </h3>
+                <button class="card-btn">Savatga</button>
+              </div>
+            </div>
+            <div class="card mebel">
+              <div class="card-img">
+                <img
+                  class="card-img"
+                  src="https://images.uzum.uz/d2h5f8d2lln9489nstv0/original.jpg"
+                  alt=""
+                />
+              </div>
+              <div class="card-info">
+                <h3 class="card-price">2 449 000 so'm</h3>
+                <mark class="card-credit">105 117 so'm/oyiga</mark>
+                <h3 class="card-name">
+                  Smartfon Xiaomi Redmi Note 13, 6/128 GB, 8/128 GB, 8/256GB,…
+                </h3>
+                <button class="card-btn">Savatga</button>
+              </div>
+            </div>
+            <div class="card mebel">
+              <div class="card-img">
+                <img
+                  class="card-img"
+                  src="https://images.uzum.uz/d3d1q0t2lln30qq44j10/original.jpg"
+                  alt=""
+                />
+              </div>
+              <div class="card-info">
+                <h3 class="card-price">2 449 000 so'm</h3>
+                <mark class="card-credit">105 117 so'm/oyiga</mark>
+                <h3 class="card-name">
+                  Smartfon Xiaomi Redmi Note 13, 6/128 GB, 8/128 GB, 8/256GB,…
+                </h3>
+                <button class="card-btn">Savatga</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </main>
+  </body>
+  <script src="./js/app.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/swiper@12/swiper-element-bundle.min.js"></script>
+</html>

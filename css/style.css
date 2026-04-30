@@ -1,0 +1,437 @@
+@import url("https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap");
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+.container {
+  width: 100%;
+  margin: auto;
+  padding-left: 70px;
+  padding-right: 70px;
+  max-width: 1906px;
+}
+body {
+  position: relative;
+}
+.site-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-top: 20px;
+}
+.header-logo-wrap {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+.mobile-nav {
+  display: flex;
+  align-items: center;
+}
+.menu-btn {
+  display: none;
+  border: none;
+  background: none;
+  font-size: 24px;
+  cursor: pointer;
+}
+.header-logo {
+  margin-top: 5px;
+}
+.cataloge-btn {
+  padding: 16px 30px;
+  border: none;
+  color: #7f4dff;
+  background-color: #e5e5ff;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 17px;
+  display: flex;
+  gap: 10px;
+}
+.inp-header {
+  outline: none;
+  border: none;
+  width: 100%;
+  text-indent: 20px;
+}
+.inp-btn {
+  height: 100%;
+  width: 100px;
+  width: 90px;
+  height: 46px;
+  cursor: pointer;
+}
+.header-inp {
+  border: 1px solid grey;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 46px;
+  width: 600px;
+  border-radius: 6px;
+  margin-right: 24px;
+}
+.info-box {
+  display: flex;
+  font-family: "Inter", sans-serif;
+  gap: 20px;
+}
+.info {
+  display: flex;
+  gap: 5px;
+  flex-direction: column;
+  cursor: pointer;
+}
+.info-box button {
+  background: none;
+  border: none;
+}
+.info-box h3 {
+  font-weight: 400;
+}
+/* .info:hover {
+  padding: 5px 25px;
+  background-color: rgb(178, 178, 178);
+  border-radius: 10px;
+} */
+swiper-container {
+  width: 100%;
+  height: 100%;
+  margin-top: 50px;
+}
+
+swiper-slide {
+  text-align: center;
+  font-size: 18px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+}
+
+.swipe-img1,
+.swipe-img2,
+.swipe-img3 {
+  display: block;
+  width: 90%;
+  height: 100%;
+  object-fit: cover;
+}
+.swipe-img2,
+.swipe-img3 {
+  width: 100%;
+}
+.smartphones {
+  margin-top: 30px;
+  font-family: "Inter";
+}
+.card-box {
+  margin-bottom: 100px;
+  margin-top: 50px;
+  display: flex;
+  gap: 40px;
+  width: 100%;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+.card {
+  width: 232px;
+  height: 456px;
+  border-radius: 6px;
+}
+.card img {
+  width: 232px;
+  height: 309px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.6s;
+}
+.card img:hover {
+  transform: scale(1.03);
+}
+.card-info {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.card-price {
+  font-size: 15px;
+  font-weight: 600;
+  line-height: 18px;
+  color: #7f4dff;
+  font-family: "Inter", sans-serif;
+}
+.card-credit {
+  width: 60%;
+  font-family: "Inter", sans-serif;
+}
+.card-name {
+  font-weight: 400;
+  font-size: 15px;
+  font-family: "Inter", sans-serif;
+}
+.card-btn {
+  height: 32px;
+  width: 100%;
+  border-radius: 8px;
+  border: none;
+  background-color: #541fd9;
+  color: white;
+  cursor: pointer;
+  font-size: 16.5px;
+  transition: 0.8s;
+}
+.card-btn:hover {
+  background-color: #6b39ea;
+  transform: translateY(-1px);
+}
+
+@media (max-width: 1500px) and (min-width: 1001px) {
+  .container {
+    padding-left: 28px;
+    padding-right: 28px;
+  }
+
+  .site-header {
+    gap: 14px;
+  }
+
+  .uzum-logo {
+    width: 210px;
+    height: auto;
+  }
+
+  .cataloge-btn {
+    padding: 13px 20px;
+    font-size: 15px;
+  }
+
+  .header-inp {
+    width: 430px;
+    margin-right: 8px;
+  }
+
+  .info-box {
+    gap: 12px;
+  }
+
+  .info h3 {
+    font-size: 14px;
+  }
+}
+
+@media (max-width: 900px) {
+  .container {
+    padding-left: 20px;
+    padding-right: 20px;
+  }
+
+  .site-header {
+    flex-wrap: wrap;
+    gap: 12px;
+  }
+
+  .mobile-nav {
+    width: 100%;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 10px;
+  }
+
+  .header-inp {
+    width: 100%;
+    margin-right: 0;
+  }
+
+  .info-box {
+    width: 100%;
+    justify-content: space-around;
+  }
+}
+
+@media (max-width: 600px) {
+  .container {
+    padding-left: 12px;
+    padding-right: 12px;
+  }
+
+  .header-logo-wrap {
+    width: 100%;
+    justify-content: space-between;
+  }
+
+  .menu-btn {
+    display: block;
+    position: relative;
+    width: 40px;
+    height: 40px;
+    border-radius: 10px;
+    background: #f3f0ff;
+    color: #6f42f5;
+    border: 1px solid #e5dcff;
+    transition: 0.2s;
+  }
+
+  .menu-btn:active {
+    transform: scale(0.96);
+  }
+
+  .menu-btn i {
+    font-size: 18px;
+  }
+
+  .mobile-nav {
+    position: fixed;
+    top: 0;
+    left: -100%;
+    width: 78%;
+    max-width: 290px;
+    height: 100vh;
+    background: #fff;
+    flex-direction: column;
+    gap: 14px;
+    padding: 78px 16px 20px;
+    transition: left 0.25s ease;
+    z-index: 1000;
+    box-shadow: 0 0 35px rgba(0, 0, 0, 0.2);
+  }
+
+  body.menu-open .mobile-nav {
+    left: 0;
+  }
+
+  .header-cataloge,
+  .header-inp,
+  .info-box {
+    width: 100%;
+    margin: 0;
+  }
+
+  .cataloge-btn {
+    width: 100%;
+    justify-content: center;
+    padding: 12px;
+    border-radius: 10px;
+    font-weight: 600;
+  }
+
+  .info-box {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 4px;
+    border-top: 1px solid #efefef;
+    padding-top: 8px;
+  }
+
+  .info {
+    flex-direction: row;
+    align-items: center;
+    justify-content: flex-start;
+    gap: 12px;
+    width: 100%;
+    padding: 10px 6px;
+    background: transparent;
+    border-radius: 10px;
+    border: none;
+  }
+
+  .info button {
+    width: 26px;
+    min-width: 26px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+
+  .info h3 {
+    font-size: 14px;
+    text-align: left;
+    line-height: 1.3;
+    color: #1f1f1f;
+    font-weight: 500;
+  }
+
+  .info:hover {
+    background: #f6f3ff;
+  }
+
+  .card-box {
+    gap: 12px;
+    margin-top: 20px;
+  }
+
+  .card {
+    width: calc(50% - 8px);
+    height: auto;
+  }
+
+  .card img {
+    width: 100%;
+    height: 210px;
+    object-fit: cover;
+  }
+
+  .card-name {
+    font-size: 13px;
+  }
+
+  .card-price {
+    font-size: 14px;
+  }
+
+  .card-btn {
+    font-size: 14px;
+    height: 30px;
+  }
+}
+
+@media (max-width: 400px) {
+  .site-header {
+    gap: 8px;
+    padding-top: 12px;
+  }
+
+  .uzum-logo {
+    width: 160px;
+    height: auto;
+  }
+
+  .inp-btn {
+    width: 56px;
+  }
+
+  .info h3 {
+    font-size: 12px;
+  }
+
+  swiper-container {
+    margin-top: 20px;
+  }
+
+  .swipe-img1,
+  .swipe-img2,
+  .swipe-img3 {
+    width: 100%;
+  }
+
+  .smartphones {
+    margin-top: 20px;
+  }
+
+  .card-box {
+    margin-top: 20px;
+    margin-bottom: 40px;
+    gap: 12px;
+  }
+
+  .card {
+    width: 100%;
+  }
+
+  .card img {
+    height: auto;
+  }
+}
